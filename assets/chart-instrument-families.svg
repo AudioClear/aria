@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-label="Accuracy by instrument family (8/8 sweep) across 54 unquantized tracks in automatic mode">
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; }
+      .title { font-size: 20px; font-weight: 600; fill: #111111; letter-spacing: -0.02em; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #70706c; }
+      .legend-hl { font-size: 12px; font-weight: 600; fill: #111111; }
+      .legend { font-size: 12px; font-weight: 400; fill: #6e6e6a; }
+      .fam { font-size: 13.5px; font-weight: 600; fill: #111111; }
+      .fam-src { font-size: 11px; font-weight: 400; fill: #84847e; }
+      .val-hl { font-size: 12.5px; font-weight: 700; fill: #111111; font-variant-numeric: tabular-nums; }
+      .val { font-size: 12px; font-weight: 400; fill: #6e6e6a; font-variant-numeric: tabular-nums; }
+      .stat-num { font-size: 24px; font-weight: 600; fill: #111111; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+      .stat-lbl { font-size: 12px; font-weight: 600; fill: #111111; }
+      .stat-sub { font-size: 11px; font-weight: 400; fill: #70706c; }
+    </style>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="0.5" y="0.5" width="879" height="559" rx="16" fill="#ffffff" stroke="#e6e6e2"/>
+
+  <!-- Header & Legend -->
+  <text x="36" y="42" class="font-sans title">Accuracy by instrument family (8/8 sweep)</text>
+  <text x="36" y="63" class="font-sans subtitle">54 unquantized tracks · 0–100 scale · pure automatic mode</text>
+
+  <circle cx="584" cy="38" r="4.5" fill="#111111"/>
+  <text x="596" y="42" class="font-sans legend-hl">AudioClear Aria</text>
+  <circle cx="716" cy="38" r="4.5" fill="#cfcfc9"/>
+  <text x="728" y="42" class="font-sans legend">Songscription (auto)</text>
+
+  <!-- Horizontal paired bars: bar x=240..790 (width=550px => 5.5px per unit) -->
+  <!-- Row 1: Piano (88.5 vs 72.4) -->
+  <text x="36" y="106" class="font-sans fam">Piano</text>
+  <text x="36" y="121" class="font-sans fam-src">16 tracks · ASAP · RWC · Slakh</text>
+  <rect x="240" y="94" width="550" height="10" rx="5" fill="#f4f4f1"/>
+  <rect x="240" y="94" width="486.75" height="10" rx="5" fill="#111111"/>
+  <text x="802" y="103" class="font-sans val-hl">88.5</text>
+  <rect x="240" y="109" width="550" height="8" rx="4" fill="#f4f4f1"/>
+  <rect x="240" y="109" width="398.2" height="8" rx="4" fill="#cfcfc9"/>
+  <text x="802" y="117" class="font-sans val">72.4</text>
+
+  <!-- Row 2: Bass (81.9 vs 80.3) -->
+  <text x="36" y="150" class="font-sans fam">Bass</text>
+  <text x="36" y="165" class="font-sans fam-src">9 tracks · RWC 2.0 (91.2) · Slakh</text>
+  <rect x="240" y="138" width="550" height="10" rx="5" fill="#f4f4f1"/>
+  <rect x="240" y="138" width="450.45" height="10" rx="5" fill="#111111"/>
+  <text x="802" y="147" class="font-sans val-hl">81.9</text>
+  <rect x="240" y="153" width="550" height="8" rx="4" fill="#f4f4f1"/>
+  <rect x="240" y="153" width="441.65" height="8" rx="4" fill="#cfcfc9"/>
+  <text x="802" y="161" class="font-sans val">80.3</text>
+
+  <!-- Row 3: Guitar (72.0 vs 67.2) -->
+  <text x="36" y="194" class="font-sans fam">Guitar</text>
+  <text x="36" y="209" class="font-sans fam-src">18 tracks · GuitarSet · RWC · Slakh</text>
+  <rect x="240" y="182" width="550" height="10" rx="5" fill="#f4f4f1"/>
+  <rect x="240" y="182" width="396" height="10" rx="5" fill="#111111"/>
+  <text x="802" y="191" class="font-sans val-hl">72.0</text>
+  <rect x="240" y="197" width="550" height="8" rx="4" fill="#f4f4f1"/>
+  <rect x="240" y="197" width="369.6" height="8" rx="4" fill="#cfcfc9"/>
+  <text x="802" y="205" class="font-sans val">67.2</text>
+
+  <!-- Row 4: Winds (69.1 vs 47.3) -->
+  <text x="36" y="238" class="font-sans fam">Winds</text>
+  <text x="36" y="253" class="font-sans fam-src">17 tracks · Bach10 · URMP · MusicNet</text>
+  <rect x="240" y="226" width="550" height="10" rx="5" fill="#f4f4f1"/>
+  <rect x="240" y="226" width="380.05" height="10" rx="5" fill="#111111"/>
+  <text x="802" y="235" class="font-sans val-hl">69.1</text>
+  <rect x="240" y="241" width="550" height="8" rx="4" fill="#f4f4f1"/>
+  <rect x="240" y="241" width="260.15" height="8" rx="4" fill="#cfcfc9"/>
+  <text x="802" y="249" class="font-sans val">47.3</text>
+
+  <!-- Row 5: Strings (66.2 vs 24.7) -->
+  <text x="36" y="282" class="font-sans fam">Strings</text>
+  <text x="36" y="297" class="font-sans fam-src">18 tracks · Bach10 · MusicNet · RWC</text>
+  <rect x="240" y="270" width="550" height="10" rx="5" fill="#f4f4f1"/>
+  <rect x="240" y="270" width="364.1" height="10" rx="5" fill="#111111"/>
+  <text x="802" y="279" class="font-sans val-hl">66.2</text>
+  <rect x="240" y="285" width="550" height="8" rx="4" fill="#f4f4f1"/>
+  <rect x="240" y="285" width="135.85" height="8" rx="4" fill="#cfcfc9"/>
+  <text x="802" y="293" class="font-sans val">24.7</text>
+
+  <!-- Row 6: Drums (60.6 vs 57.1) -->
+  <text x="36" y="326" class="font-sans fam">Drums (all)</text>
+  <text x="36" y="341" class="font-sans fam-src">17 tracks · Groove MIDI · RWC · Slakh</text>
+  <rect x="240" y="314" width="550" height="10" rx="5" fill="#f4f4f1"/>
+  <rect x="240" y="314" width="333.3" height="10" rx="5" fill="#111111"/>
+  <text x="802" y="323" class="font-sans val-hl">60.6</text>
+  <rect x="240" y="329" width="550" height="8" rx="4" fill="#f4f4f1"/>
+  <rect x="240" y="329" width="314.05" height="8" rx="4" fill="#cfcfc9"/>
+  <text x="802" y="337" class="font-sans val">57.1</text>
+
+  <!-- Row 7: Vocals (51.5 vs 50.7) -->
+  <text x="36" y="370" class="font-sans fam">Vocals (all)</text>
+  <text x="36" y="385" class="font-sans fam-src">12 tracks · RWC pop 82.4 vs. 74.5</text>
+  <rect x="240" y="358" width="550" height="10" rx="5" fill="#f4f4f1"/>
+  <rect x="240" y="358" width="283.25" height="10" rx="5" fill="#111111"/>
+  <text x="802" y="367" class="font-sans val-hl">51.5</text>
+  <rect x="240" y="373" width="550" height="8" rx="4" fill="#f4f4f1"/>
+  <rect x="240" y="373" width="278.85" height="8" rx="4" fill="#cfcfc9"/>
+  <text x="802" y="381" class="font-sans val">50.7</text>
+
+  <!-- Row 8: Synth & other (12.2 vs 5.1) -->
+  <text x="36" y="414" class="font-sans fam">Synth &amp; other</text>
+  <text x="36" y="429" class="font-sans fam-src">7 tracks · RWC 2.0 · Slakh2100</text>
+  <rect x="240" y="402" width="550" height="10" rx="5" fill="#f4f4f1"/>
+  <rect x="240" y="402" width="67.1" height="10" rx="5" fill="#111111"/>
+  <text x="802" y="411" class="font-sans val-hl">12.2</text>
+  <rect x="240" y="417" width="550" height="8" rx="4" fill="#f4f4f1"/>
+  <rect x="240" y="417" width="28.05" height="8" rx="4" fill="#cfcfc9"/>
+  <text x="802" y="425" class="font-sans val">5.1</text>
+
+  <!-- Divider -->
+  <line x1="36" y1="452" x2="844" y2="452" stroke="#e6e6e2" stroke-width="1"/>
+
+  <!-- 3 Callout Metric Tiles -->
+  <rect x="36" y="468" width="258" height="72" rx="10" fill="#f7f7f5"/>
+  <text x="52" y="498" class="font-sans stat-num">0</text>
+  <text x="52" y="517" class="font-sans stat-lbl">Phantom notes (66 tracks)</text>
+  <text x="52" y="532" class="font-sans stat-sub">0 vocals, 0 guitars, 0 drums, 0 solo-drum melodies</text>
+
+  <rect x="311" y="468" width="258" height="72" rx="10" fill="#f7f7f5"/>
+  <text x="327" y="498" class="font-sans stat-num">69.1</text>
+  <text x="327" y="517" class="font-sans stat-lbl">Multi-instrument F1 (36-class)</text>
+  <text x="327" y="532" class="font-sans stat-sub">46 pitched tracks · vs. 52.5 auto / 53.1 hybrid</text>
+
+  <rect x="586" y="468" width="258" height="72" rx="10" fill="#f7f7f5"/>
+  <text x="602" y="498" class="font-sans stat-num">97.3%</text>
+  <text x="602" y="517" class="font-sans stat-lbl">Piano sustain-pedal F1</text>
+  <text x="602" y="532" class="font-sans stat-sub">96.3 pedal playback (5/5) · 1.64 velocity MAE</text>
+</svg>

@@ -4,6 +4,12 @@
 
 [Technical Report](https://www.audioclear.app/aria) | [Audio to MIDI](https://www.audioclear.app/features/audio-to-midi) | [Audio to Sheet Music](https://www.audioclear.app/features/audio-to-sheet-music) | [Chord Finder](https://www.audioclear.app/features/chord-finder) | [Enterprise API](https://www.audioclear.app/developers) | [Agent Skill](https://github.com/AudioClear/skills) | [llms.txt](https://www.audioclear.app/llms.txt)
 
+<p align="center">
+  <a href="https://www.audioclear.app/aria">
+    <img src="assets/aria-cover.webp" alt="AudioClear Aria 63-instrument audio-to-MIDI and sheet music benchmark report" width="100%" />
+  </a>
+</p>
+
 ---
 
 ## Overview
@@ -31,6 +37,10 @@ All models processed identical audio and were scored using unified `mir_eval` un
 
 ### 1. All 9 Public Datasets (54 Unquantized Tracks)
 
+<p align="center">
+  <img src="assets/chart-overall-accuracy.svg" alt="Overall audio-to-MIDI accuracy across 9 public datasets (54 unquantized tracks)" width="100%" />
+</p>
+
 | Dataset | Aria (Auto) | Songscription (Auto) | Songscription (Hybrid)* | Dettato 2.0 | MuScriptor-L |
 |---|---:|---:|---:|---:|---:|
 | ASAP Solo Piano (5) | **90.5** | 69.0 | 90.2* | 79.9 | 61.8 |
@@ -50,6 +60,10 @@ All models processed identical audio and were scored using unified `mir_eval` un
 ---
 
 ### 2. Accuracy by Instrument Family (8/8 Sweep, Auto Mode)
+
+<p align="center">
+  <img src="assets/chart-instrument-families.svg" alt="Accuracy by instrument family (8/8 sweep) across 54 unquantized tracks in automatic mode" width="100%" />
+</p>
 
 | Instrument Family | Evaluation Scope | AudioClear Aria (Auto) | Songscription (Auto) |
 |---|---|---:|---:|
@@ -83,6 +97,10 @@ Evaluated across all 8 pitched datasets (46 unquantized tracks). On strict onset
 ---
 
 ### 4. ASAP Solo Piano Breakdown (Dynamics & Sustain Pedal)
+
+<p align="center">
+  <img src="assets/chart-solo-piano.svg" alt="Solo piano in automatic mode on ASAP classical recordings" width="100%" />
+</p>
 
 Against Yamaha Disklavier ground truth, Aria runs in pure automatic mode while capturing soft-to-loud touch dynamics (**1.64** velocity MAE) and **97.3%** sustain-pedal frame F1. Sustain pedal messages are routed exclusively to Performance MIDI and playback audio so Quantized MIDI and sheet music remain uncluttered.
 
