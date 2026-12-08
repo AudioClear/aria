@@ -1,38 +1,52 @@
-# AudioClear Aria
+<div align="center">
 
-**Automatic 63-Instrument Audio-to-MIDI, Sheet Music (MusicXML 4.0 & TAB), and Chord Recognition AI.**
+# 🎵 AudioClear Aria
 
-[Technical Report](https://www.audioclear.app/aria) · [Audio to MIDI](https://www.audioclear.app/features/audio-to-midi) · [Audio to Sheet Music](https://www.audioclear.app/features/audio-to-sheet-music) · [Chord Finder](https://www.audioclear.app/features/chord-finder) · [Enterprise API](https://www.audioclear.app/developers) · [Agent Skill](https://github.com/AudioClear/skills) · [llms.txt](https://www.audioclear.app/llms.txt)
+**Automatic 63-Instrument Audio-to-MIDI, Sheet Music (MusicXML 4.0 & TAB), and Chord Recognition AI**
 
-<p align="center">
-  <a href="https://www.audioclear.app/aria">
-    <img src="assets/aria-cover.webp" alt="AudioClear Aria 63-instrument audio-to-MIDI and sheet music benchmark report" width="100%" />
-  </a>
-</p>
+[📄 Technical Report](https://www.audioclear.app/aria) ·
+[🎹 Audio to MIDI](https://www.audioclear.app/features/audio-to-midi) ·
+[🎼 Sheet Music](https://www.audioclear.app/features/audio-to-sheet-music) ·
+[🎸 Chord Finder](https://www.audioclear.app/features/chord-finder) ·
+[⚡ Enterprise API](https://www.audioclear.app/developers) ·
+[🤖 Agent Skill](https://github.com/AudioClear/skills) ·
+[🌐 llms.txt](https://www.audioclear.app/llms.txt)
 
-## Overview
+<br />
 
-**AudioClear Aria** converts any audio or video recording into editable multi-track MIDI, sheet music, and beat-locked chords in a single automatic pass—no genre presets or manual solo/full-band switching required.
+<a href="https://www.audioclear.app/aria">
+  <img src="assets/aria-cover.webp" alt="AudioClear Aria 63-instrument audio-to-MIDI and sheet music benchmark report" width="100%" />
+</a>
 
-- **63 instruments across 9 families**: Pure automatic detection, or manual selection of up to **16 instruments** simultaneously ([full catalog](docs/instruments.md)).
-- **Expressive dynamics & zero hallucinations**: Preserves real MIDI velocity and piano sustain pedal (`CC64`) with **0 phantom notes** across 66 evaluated recordings.
-- **62 stereo chord qualities**: Major/minor triads, sevenths, extensions, altered voicings, and slash chords with 6-string guitar diagrams.
-- **Fast, DAW-ready exports**: Finishes a 3–4 minute song in **10–19 seconds** and outputs **Performance MIDI**, **Quantized MIDI**, **per-instrument MIDI (.zip)**, **MusicXML 4.0**, **printable PDF**, and **Guitar/Bass TAB**.
+</div>
 
 ---
 
-## Benchmarks
+## ✨ Overview
+
+**AudioClear Aria** converts any audio or video recording into editable multi-track MIDI, sheet music, and beat-locked chords in a single automatic pass — no genre presets or manual solo/full-band switching required.
+
+- 🎻 **63 Instruments Across 9 Families** — Pure automatic detection, or manual selection of up to **16 instruments** simultaneously ([full catalog](docs/instruments.md)).
+- 🎯 **Expressive Dynamics & Zero Hallucinations** — Preserves real MIDI velocity and piano sustain pedal (`CC64`) with **0 phantom notes** across 66 evaluated recordings.
+- 🎸 **62 Stereo Chord Qualities** — Major/minor triads, sevenths, extensions, altered voicings, and slash chords with 6-string guitar diagrams.
+- ⚡ **Fast, DAW-Ready Exports** — Finishes a 3–4 minute song in **10–19 seconds** and exports **Performance MIDI**, **Quantized MIDI**, **per-instrument MIDI (`.zip`)**, **MusicXML 4.0**, **printable PDF**, and **Guitar/Bass TAB**.
+
+---
+
+## 📊 Benchmarks
 
 Evaluated in pure automatic mode on **54 unquantized recordings across 9 public datasets** using unified `mir_eval` scoring ([raw JSON](benchmarks/results.json) · [model card](MODEL_CARD.md) · [full interactive report](https://www.audioclear.app/aria)).
 
-### Overall Accuracy (9 Public Datasets)
+### 🏆 Overall Accuracy (9 Public Datasets)
 
 <p align="center">
   <img src="assets/chart-overall-accuracy.svg" alt="Overall audio-to-MIDI accuracy across 9 public datasets (54 unquantized tracks)" width="100%" />
 </p>
 
 <details>
-<summary>View per-dataset breakdown (9 datasets, 54 tracks)</summary>
+<summary>📋 View per-dataset breakdown (9 datasets, 54 tracks)</summary>
+
+<br />
 
 | Dataset | Aria (Auto) | Songscription (Auto) | Songscription (Hybrid)* | Dettato 2.0 | MuScriptor-L |
 |---|---:|---:|---:|---:|---:|
@@ -51,19 +65,19 @@ Evaluated in pure automatic mode on **54 unquantized recordings across 9 public 
 
 </details>
 
-### 8/8 Instrument Family Sweep & Musical Fidelity
+### 🎷 8/8 Instrument Family Sweep & Musical Fidelity
 
 <p align="center">
   <img src="assets/chart-instrument-families.svg" alt="Accuracy by instrument family (8/8 sweep) across 54 unquantized tracks in automatic mode" width="100%" />
 </p>
 
-### Solo Piano in Automatic Mode
+### 🎹 Solo Piano in Automatic Mode
 
 <p align="center">
   <img src="assets/chart-solo-piano.svg" alt="Solo piano in automatic mode on ASAP classical recordings" width="100%" />
 </p>
 
-### Stereo Chord Recognition (62 Chord Qualities)
+### 🎼 Stereo Chord Recognition (62 Chord Qualities)
 
 | Dataset | Root | Triad | Seventh | MIREX |
 |---|---:|---:|---:|---:|
@@ -73,17 +87,17 @@ Evaluated in pure automatic mode on **54 unquantized recordings across 9 public 
 
 ---
 
-## Try Aria
+## 🚀 Try Aria
 
-### Web Studio
+### 🌐 Web Studio
 
 Start with **5 free minutes** on sign-up (full songs, no 30-second preview limit). Paid plans start at **$6/month** (billed annually) or **$8/month** for 120 minutes, covering every AudioClear tool.
 
-- [Audio to MIDI](https://www.audioclear.app/features/audio-to-midi) · [Audio to Sheet Music](https://www.audioclear.app/features/audio-to-sheet-music) · [Chord Finder](https://www.audioclear.app/features/chord-finder) · [Pricing](https://www.audioclear.app/pricing)
+> 🔗 [Audio to MIDI](https://www.audioclear.app/features/audio-to-midi) · [Audio to Sheet Music](https://www.audioclear.app/features/audio-to-sheet-music) · [Chord Finder](https://www.audioclear.app/features/chord-finder) · [Pricing](https://www.audioclear.app/pricing)
 
-### Enterprise API & AI Agent Skill
+### ⚡ Enterprise API & 🤖 AI Agent Skill
 
-Pay-as-you-go REST API (`https://api.audioclear.app`) with isolated USD billing, direct file uploads up to 1 GB, and signed webhooks:
+Pay-as-you-go REST API (`https://api.audioclear.app`) with isolated USD billing, direct file uploads up to **1 GB**, and signed webhooks:
 
 | Endpoint | Output | Price |
 |---|---|---:|
@@ -98,17 +112,17 @@ curl -X POST "https://api.audioclear.app/v1/audio-to-sheet-music" \
   -d '{"audio_url": "https://example.com/song.mp3"}'
 ```
 
-For AI coding agents (Claude, Codex, Gemini, Cursor):
+Install the official Agent Skill for **Claude, Codex, Gemini, Cursor**, and any `SKILL.md`-compatible agent:
 
 ```bash
 npx skills add AudioClear/skills
 ```
 
-- [Developer Portal](https://www.audioclear.app/developers) · [API Docs](https://www.audioclear.app/developers/docs) · [OpenAPI 3.1](https://www.audioclear.app/api/developers/openapi.json) · [AudioClear/skills](https://github.com/AudioClear/skills)
+> 🔗 [Developer Portal](https://www.audioclear.app/developers) · [API Docs](https://www.audioclear.app/developers/docs) · [OpenAPI 3.1](https://www.audioclear.app/api/developers/openapi.json) · [AudioClear/skills](https://github.com/AudioClear/skills)
 
 ---
 
-## Citation
+## 📝 Citation & License
 
 ```bibtex
 @misc{audioclear2026aria,
