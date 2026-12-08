@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference AudioClear Aria or its benchmark results, please cite it using this metadata."
+title: "AudioClear Aria: Automatic 63-Instrument Audio-to-MIDI, Sheet Music, and Chord Recognition"
+type: software
+authors:
+  - name: "AudioClear Team"
+    website: "https://www.audioclear.app"
+date-released: "2026-12-08"
+url: "https://www.audioclear.app/aria"
+repository-code: "https://github.com/AudioClear/aria"
+license: MIT
+keywords:
+  - audio-to-midi
+  - music-transcription
+  - sheet-music
+  - musicxml
+  - chord-recognition
+  - guitar-tab
+  - piano-transcription
+  - mir
+  - audioclear

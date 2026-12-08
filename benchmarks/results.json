@@ -1,0 +1,107 @@
+{
+  "model": "AudioClear Aria",
+  "organization": "AudioClear",
+  "published_at": "2026-12-07",
+  "updated_at": "2026-12-08",
+  "canonical_url": "https://www.audioclear.app/aria",
+  "markdown_report_url": "https://www.audioclear.app/aria.md",
+  "api_docs_url": "https://www.audioclear.app/developers/docs",
+  "capabilities": {
+    "canonical_instruments": 63,
+    "instrument_families": 9,
+    "max_manual_instruments": 16,
+    "chord_qualities": 62,
+    "typical_turnaround_seconds": [10, 19],
+    "exports": [
+      "Performance MIDI (.mid)",
+      "Quantized MIDI (.mid)",
+      "One MIDI per instrument (.zip)",
+      "MusicXML 4.0 (.musicxml)",
+      "Printable PDF (.pdf)",
+      "Guitar & Bass TAB"
+    ]
+  },
+  "headline_metrics": {
+    "overall_9_dataset_macro_54_tracks": {
+      "aria_auto": 71.4,
+      "dettato_2_0_auto": 66.2,
+      "songscription_hybrid": 66.0,
+      "songscription_auto": 63.6,
+      "muscriptor_large_auto": 55.4
+    },
+    "pitched_8_dataset_macro_46_tracks": {
+      "aria_auto": 72.9,
+      "dettato_2_0_auto": 68.6,
+      "songscription_hybrid": 67.4,
+      "songscription_auto": 64.7,
+      "muscriptor_large_auto": 56.6
+    },
+    "multi_instrument_36_class_f1_46_tracks": {
+      "aria_auto": 69.1,
+      "songscription_auto": 52.5,
+      "songscription_hybrid": 53.1,
+      "onset_offset_aria_auto": 56.1,
+      "onset_offset_songscription_auto": 35.3,
+      "onset_offset_songscription_hybrid": 39.9,
+      "track_wins_vs_auto": "38/46 (82.6%)",
+      "track_wins_vs_hybrid": "37/46 (80.4%)"
+    },
+    "solo_piano_asap_auto_mode": {
+      "finger_hold_accuracy": 90.5,
+      "pedal_playback": 96.3,
+      "pedal_frame_f1_percent": 97.3,
+      "disklavier_velocity_mae": 1.64,
+      "disklavier_velocity_r": 0.986
+    },
+    "phantom_notes_66_tracks": {
+      "vocals": 0,
+      "guitars": 0,
+      "drums": 0,
+      "drum_solo_melodies": 0
+    },
+    "instrument_family_sweep": "8/8"
+  },
+  "datasets_9_way": [
+    { "dataset": "ASAP Solo Piano", "tracks": 5, "aria_auto": 90.5, "songscription_auto": 69.0, "songscription_hybrid": 90.2, "dettato_2_0": 79.9, "muscriptor_large": 61.8 },
+    { "dataset": "RWC 2.0 Full-Band Pop", "tracks": 5, "aria_auto": 66.3, "songscription_auto": 55.1, "songscription_hybrid": 55.1, "dettato_2_0": 55.9, "muscriptor_large": 50.1 },
+    { "dataset": "Slakh2100 Studio", "tracks": 4, "aria_auto": 67.0, "songscription_auto": 63.3, "songscription_hybrid": 63.3, "dettato_2_0": 61.9, "muscriptor_large": 51.3 },
+    { "dataset": "MusicNet Chamber", "tracks": 5, "aria_auto": 62.9, "songscription_auto": 59.5, "songscription_hybrid": 59.5, "dettato_2_0": 63.4, "muscriptor_large": 55.2 },
+    { "dataset": "GuitarSet Acoustic", "tracks": 10, "aria_auto": 80.9, "songscription_auto": 76.3, "songscription_hybrid": 76.3, "dettato_2_0": 80.8, "muscriptor_large": 68.5 },
+    { "dataset": "Bach10 Quartets", "tracks": 10, "aria_auto": 92.6, "songscription_auto": 78.5, "songscription_hybrid": 78.5, "dettato_2_0": 92.4, "muscriptor_large": 63.8 },
+    { "dataset": "URMP Wind Trio", "tracks": 1, "aria_auto": 87.7, "songscription_auto": 80.3, "songscription_hybrid": 80.3, "dettato_2_0": 87.7, "muscriptor_large": 67.0 },
+    { "dataset": "GTSinger A Cappella", "tracks": 6, "aria_auto": 35.6, "songscription_auto": 35.9, "songscription_hybrid": 35.9, "dettato_2_0": 26.6, "muscriptor_large": 35.1 },
+    { "dataset": "Groove MIDI Solo Drums (MT3 F1)", "tracks": 8, "aria_auto": 58.8, "songscription_auto": 54.7, "songscription_hybrid": 54.7, "dettato_2_0": 47.1, "muscriptor_large": 45.7 }
+  ],
+  "instrument_families_8": [
+    { "family": "Piano", "tracks": 16, "aria_auto": 88.5, "songscription_auto": 72.4 },
+    { "family": "Bass", "tracks": 9, "aria_auto": 81.9, "songscription_auto": 80.3 },
+    { "family": "Guitar", "tracks": 18, "aria_auto": 72.0, "songscription_auto": 67.2 },
+    { "family": "Winds", "tracks": 17, "aria_auto": 69.1, "songscription_auto": 47.3 },
+    { "family": "Strings", "tracks": 18, "aria_auto": 66.2, "songscription_auto": 24.7 },
+    { "family": "Drums (all)", "tracks": 17, "aria_auto": 60.6, "songscription_auto": 57.1 },
+    { "family": "Vocals (all)", "tracks": 12, "aria_auto": 51.5, "songscription_auto": 50.7 },
+    { "family": "Synth & other", "tracks": 7, "aria_auto": 12.2, "songscription_auto": 5.1 }
+  ],
+  "separation_36_class_f1": [
+    { "dataset": "ASAP Solo Piano", "tracks": 5, "aria_auto": 98.9, "songscription_auto": 94.3, "songscription_hybrid": 98.9, "win_vs_auto": "5/5", "win_vs_hybrid": "4/5" },
+    { "dataset": "RWC 2.0 Full-Band Pop", "tracks": 5, "aria_auto": 47.2, "songscription_auto": 42.6, "songscription_hybrid": 42.6, "win_vs_auto": "5/5", "win_vs_hybrid": "5/5" },
+    { "dataset": "Slakh2100 Studio", "tracks": 4, "aria_auto": 54.1, "songscription_auto": 51.5, "songscription_hybrid": 51.5, "win_vs_auto": "4/4", "win_vs_hybrid": "4/4" },
+    { "dataset": "MusicNet Chamber", "tracks": 5, "aria_auto": 67.0, "songscription_auto": 60.0, "songscription_hybrid": 60.0, "win_vs_auto": "4/5", "win_vs_hybrid": "4/5" },
+    { "dataset": "GuitarSet Acoustic", "tracks": 10, "aria_auto": 89.0, "songscription_auto": 86.0, "songscription_hybrid": 86.0, "win_vs_auto": "7/10", "win_vs_hybrid": "7/10" },
+    { "dataset": "Bach10 Quartets", "tracks": 10, "aria_auto": 76.9, "songscription_auto": 3.4, "songscription_hybrid": 3.4, "win_vs_auto": "10/10", "win_vs_hybrid": "10/10" },
+    { "dataset": "URMP Wind Trio", "tracks": 1, "aria_auto": 94.7, "songscription_auto": 56.7, "songscription_hybrid": 56.7, "win_vs_auto": "1/1", "win_vs_hybrid": "1/1" },
+    { "dataset": "GTSinger A Cappella", "tracks": 6, "aria_auto": 24.8, "songscription_auto": 25.5, "songscription_hybrid": 25.5, "win_vs_auto": "2/6", "win_vs_hybrid": "2/6" }
+  ],
+  "stereo_chord_recognition_62_qualities": [
+    { "dataset": "RWC 2.0 Pop", "tracks": 5, "root_percent": 88.3, "triad_percent": 87.0, "seventh_percent": 74.2, "mirex_percent": 92.1 },
+    { "dataset": "GuitarSet Strummed", "tracks": 4, "root_percent": 92.7, "triad_percent": 90.4, "seventh_percent": 82.3, "mirex_percent": 88.3 },
+    { "dataset": "JazzSAMBA Live Quintet", "tracks": 3, "root_percent": 68.0, "triad_percent": 63.7, "seventh_percent": 59.1, "mirex_percent": 72.7 }
+  ],
+  "asap_solo_piano_breakdown": [
+    { "piece": "Bach BWV 858 Fugue", "aria_auto": 98.3, "ss_manual": 98.0, "ss_auto": 72.3, "pedal_aria": 98.3, "pedal_ss_manual": 98.0, "velocity_mae_aria": 1.10, "velocity_mae_ss_manual": 1.12 },
+    { "piece": "Beethoven Sonata 5-1", "aria_auto": 92.0, "ss_manual": 91.6, "ss_auto": 73.9, "pedal_aria": 98.1, "pedal_ss_manual": 97.8, "velocity_mae_aria": 1.48, "velocity_mae_ss_manual": 1.57 },
+    { "piece": "Chopin Etude Op. 10 No. 12", "aria_auto": 89.3, "ss_manual": 89.5, "ss_auto": 74.2, "pedal_aria": 95.3, "pedal_ss_manual": 94.3, "velocity_mae_aria": 2.13, "velocity_mae_ss_manual": 2.33 },
+    { "piece": "Liszt Etude S.145 No. 2", "aria_auto": 92.0, "ss_manual": 91.7, "ss_auto": 60.2, "pedal_aria": 95.2, "pedal_ss_manual": 94.4, "velocity_mae_aria": 2.08, "velocity_mae_ss_manual": 2.21 },
+    { "piece": "Rachmaninoff Prelude Op. 23 No. 6", "aria_auto": 80.8, "ss_manual": 80.2, "ss_auto": 64.7, "pedal_aria": 94.8, "pedal_ss_manual": 91.4, "velocity_mae_aria": 1.41, "velocity_mae_ss_manual": 1.47 }
+  ]
+}
